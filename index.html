@@ -109,7 +109,7 @@ function render(){
   });
   $('more').style.display = list.length > shown ? 'block' : 'none';
 }
-fetch('site_data.json').then(r=>r.json()).then(d=>{
+fetch('site_data.json?v=20261231').then(r=>r.json()).then(d=>{
   PAGES = d.pages.slice().reverse();
   $('eyebrow').textContent = PAGES.length + ' 个资源 · 免费直链 · 持续更新';
   HOT.forEach(w=>{
